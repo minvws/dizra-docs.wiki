@@ -14,9 +14,9 @@ In NEN 7522 zijn de rollen gespecificeerd voor het beheer van standaarden. We he
 | Financier | Ministerie van VWS, zij sponsort de bijeenkomsten en facilitering |
 | Autorisator | Informatieberaad Zorg, vaststelling van de DIZRA wordt uitgevoerd in een vergadering van het beraad, na advies door de Architectuurboard Zorg. |
 | Expert | Alle individuen in de Architectuurcommunity Zorg |
-| Functioneel beheerder | Zorginstituut Nederland - Beheerteam DIZRA |
-| Technisch beheerder | Zorginstituut Nederland - Beheerteam DIZRA |
-| Distributeur | Zorginstituut Nederland - Beheerteam DIZRA |
+| Functioneel beheerder | Zorginstituut Nederland - DIZRA Beheerteam |
+| Technisch beheerder | Zorginstituut Nederland - DIZRA Beheerteam |
+| Distributeur | Zorginstituut Nederland - DIZRA Beheerteam |
 | Eindgebruiker | Alle programma's en projecten voor gegevensuitwisseling in de zorg. |
 
 
@@ -24,4 +24,4 @@ DIZRA is ontwikkeld als open source en mag gebruikt worden onder de volgende lic
 
 <img style="float: left;" src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png">
 
-This document is released under the [Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license](https://creativecommons.org/licenses/by-sa/4.0/).
+This repository is released under the [Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license](https://creativecommons.org/licenses/by-sa/4.0/).
