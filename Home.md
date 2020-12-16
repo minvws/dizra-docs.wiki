@@ -1,4 +1,4 @@
-Welkom bij de DIZRA Wiki. In deze wiki geven we een korte uitleg over de werkwijze rondom het beheer en onderhoud van DIZRA. De werkwijze voor het uitvoeren van een wijziging volgt de standaard GitHub flow zoals beschreven in https://guides.github.com/introduction/flow/. Vooraf aan een wijziging moet de motivatie beschreven. Deze beschrijving is opgenomen in een issue.
+Welkom bij de DIZRA Wiki. In deze wiki geven we een korte uitleg over de werkwijze rondom het beheer en onderhoud van DIZRA. De werkwijze voor het uitvoeren van een wijziging volgt de standaard GitHub flow zoals beschreven in https://guides.github.com/introduction/flow/. Vooraf aan een wijziging moet de motivatie beschreven zijn. Deze beschrijving is opgenomen in een issue.
 
 In onderstaand figuur is de flow weergegeven. 
 
