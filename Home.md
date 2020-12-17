@@ -13,14 +13,13 @@ DIZRA hanteert de Semantic Versioning specificatie voor het versiebeheer, zie (h
 
 Aangezien DIZRA geen software is, maar documentatie, wordt het versiebeheer als volgt ingevuld:
 
-**Patch**
+### Patch
 Een patch release geeft aan dat de referentiearchitectuur niet significant is veranderd. Er zijn geen principes of onderliggende richtlijnen geïntroduceerd of veranderd. Het wordt gebruikt om een tekst beter leesbaar te maken of om spelfouten te herstellen. Het verhaal en de uitleg van DIZRA blijft identiek met een patch. Een patch wordt niet ter goedkeuring voorgelegd aan het Informatieberaad.
 
-**Minor**
-
+### Minor
 Een minor release wordt gebruikt om aan te geven dat richtlijnen aan de referentiearchitectuur zijn toegevoegd of veranderd. De principes in het manifest zijn echter niet veranderd. Met de nieuwe of gewijzigde richtlijnen wordt een andere invulling gegeven aan de principes. Als met de introductie een impact wordt verwacht op het architectuurlandschap, dan zal de release worden voorgelegd aan het Informatieberaad.
 
-**Major**
+### Major
 Een major release geeft aan dat de principes in de referentiearchitectuur zijn veranderd. Een nieuw principe is toegevoegd of een bestaande is gewijzigd. De introductie van deze verandering heeft eveneens wijzigingen in de richtlijnen tot gevold. Een major release wordt alttijd voorgelegd ter goedkeuring aan het Informatieberaad.
 
 ## Beheerorganisatie
