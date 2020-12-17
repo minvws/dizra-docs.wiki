@@ -20,7 +20,7 @@ Een patch release geeft aan dat de referentiearchitectuur niet significant is ve
 Een minor release wordt gebruikt om aan te geven dat richtlijnen aan de referentiearchitectuur zijn toegevoegd of veranderd. De principes in het manifest zijn echter niet veranderd. Met de nieuwe of gewijzigde richtlijnen wordt een andere invulling gegeven aan de principes. Als met de introductie een impact wordt verwacht op het architectuurlandschap, dan zal de release worden voorgelegd aan het Informatieberaad.
 
 ### Major
-Een major release geeft aan dat de principes in de referentiearchitectuur zijn veranderd. Een nieuw principe is toegevoegd of een bestaande is gewijzigd. De introductie van deze verandering heeft eveneens wijzigingen in de richtlijnen tot gevold. Een major release wordt alttijd voorgelegd ter goedkeuring aan het Informatieberaad.
+Een major release geeft aan dat de principes in de referentiearchitectuur zijn veranderd. Een nieuw principe is toegevoegd of een bestaande is gewijzigd. De introductie van deze verandering heeft eveneens wijzigingen in de richtlijnen tot gevolg. Een major release wordt altijd voorgelegd ter goedkeuring aan het Informatieberaad.
 
 ## Beheerorganisatie
 
