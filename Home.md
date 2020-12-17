@@ -20,6 +20,23 @@ In NEN 7522 zijn de rollen gespecificeerd voor het beheer van standaarden. We he
 | Eindgebruiker | Alle programma's en projecten voor gegevensuitwisseling in de zorg. |
 
 
+# Versiebeheer
+
+DIZRA hanteert de Semantic Versioning specificatie voor het versiebeheer, zie (https://semver.org). Dit betekent dat het versienummer wordt weergegeven door 3 nummers die met een punt zijn gescheiden (x.y.z waarbij x de major release is, y de minor en z de patch).
+
+Aangezien DIZRA geen software is, maar documentatie, wordt het versiebeheer als volgt ingevuld:
+
+**Patch**
+Een patch release geeft aan dat de referentiearchitectuur niet significant is veranderd. Er zijn geen principes of onderliggende richtlijnen geïntroduceerd of veranderd. Het wordt gebruikt om een tekst beter leesbaar te maken of om spelfouten te herstellen. Het verhaal en de uitleg van DIZRA blijft identiek met een patch. Een patch wordt niet ter goedkeuring voorgelegd aan het Informatieberaad.
+
+**Minor**
+
+Een minor release wordt gebruikt om aan te geven dat richtlijnen aan de referentiearchitectuur zijn toegevoegd of veranderd. De principes in het manifest zijn echter niet veranderd. Met de nieuwe of gewijzigde richtlijnen wordt een andere invulling gegeven aan de principes. Als met de introductie een impact wordt verwacht op het architectuurlandschap, dan zal de release worden voorgelegd aan het Informatieberaad.
+
+**Major**
+Een major release geeft aan dat de principes in de referentiearchitectuur zijn veranderd. Een nieuw principe is toegevoegd of een bestaande is gewijzigd. De introductie van deze verandering heeft eveneens wijzigingen in de richtlijnen tot gevold. Een major release wordt alttijd voorgelegd ter goedkeuring aan het Informatieberaad.
+
+
 DIZRA is ontwikkeld als open source en mag gebruikt worden onder de volgende licentie:
 
 <img style="float: left;" src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png">
