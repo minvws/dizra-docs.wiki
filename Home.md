@@ -25,6 +25,9 @@ Een major release geeft aan dat de principes in de referentiearchitectuur zijn v
 ## Branching
 We hanteren een release branch als branching strategie. Dit betekent dat er meerdere issues in een branch zijn opgenomen en samen een nieuwe release vormen.
 
+## Release
+Een release wordt als zodanig getagged en historisch bewaard.
+
 ## Beheerorganisatie
 
 In NEN 7522 zijn de rollen gespecificeerd voor het beheer van standaarden. We hebben in onderstaande tabel deze rollen weergegeven en de wijze waarop ze zijn ingevuld. DIZRA is echter momenteel nog geen formele standaard, maar een product van alle individuele bijdragen uit de Architectuurcommunity Zorg, binnenkort de zorgbrede community.
