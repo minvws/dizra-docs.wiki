@@ -1,6 +1,6 @@
 # Wijzigingenbeheer
 
-Welkom bij de DIZRA Wiki. In deze wiki geven we een korte uitleg over de werkwijze rondom het beheer en onderhoud van DIZRA. De werkwijze voor het uitvoeren van een wijziging volgt de standaard GitHub flow zoals beschreven in https://guides.github.com/introduction/flow/. Vooraf aan een wijziging moet de motivatie beschreven zijn. Deze beschrijving is opgenomen in een issue. Alle wijzigingen die opgenomen zijn in de 'master'-branche, worden automatisch gepubliceerd in de DIZRA GitBook.
+Welkom bij de DIZRA Wiki. In deze wiki geven we een korte uitleg over de werkwijze rondom het beheer en onderhoud van DIZRA. De werkwijze voor het uitvoeren van een wijziging volgt de standaard GitHub flow zoals beschreven in https://guides.github.com/introduction/flow/. Vooraf aan een wijziging moet de motivatie beschreven zijn. Deze beschrijving is opgenomen in een issue. Alle wijzigingen die opgenomen zijn in de 'master'-branche en in de versiebranches, worden automatisch gepubliceerd in de DIZRA GitBook.
 
 In onderstaand figuur is de flow weergegeven. 
 
